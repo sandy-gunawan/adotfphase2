@@ -14,7 +14,7 @@ location          = "indonesiacentral"
 #tenant_id = "020201e2-0ae9-446c-8981-55a2bdecc00d" # Azure AD tenant ID (az account show --query tenantId -o tsv)
 
 # Governance
-cost_center    = "Engineering-Dev"
+cost_center    = "Platform-Dev"
 owner_email    = "devops@contoso.com"
 repository_url = "https://dev.azure.com/contoso/terraform-infrastructure"
 
