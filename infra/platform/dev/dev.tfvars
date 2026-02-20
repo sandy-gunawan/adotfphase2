@@ -4,8 +4,8 @@
 # Philosophy: Simple networking, no expensive security features
 # =============================================================================
 
-organization_name = "contoso-bsi"
-project_name      = "contoso-bsidemo"
+organization_name = "demo-bsi"
+project_name      = "contoso-bsi"
 environment       = "dev"
 location          = "indonesiacentral"
 
